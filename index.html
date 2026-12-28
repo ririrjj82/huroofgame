@@ -4166,7 +4166,15 @@
         return null;
       }
       function initFirebase() {
-        var cfg = getFbConfig();
+        var cfg = {
+  apiKey: "AIzaSyDfl6Oagh50agDvAcesVMMST6cZBjv4lXQ",
+  authDomain: "khaliyat-al-tarikh.firebaseapp.com",
+  projectId: "khaliyat-al-tarikh",
+  storageBucket: "khaliyat-al-tarikh.firebasestorage.app",
+  messagingSenderId: "377103100945",
+  appId: "1:377103100945:web:b351928ee7a533ef9895b0",
+  measurementId: "G-88DZN2QDY5"
+};
         if (!cfg || !cfg.projectId) {
           setFbStatus('الغرف أونلاين تحتاج إعداد Firebase (أو افتح «إعداد Firebase» بالأسفل للاستضافة الخارجية). اللعب المحلي والذكاء الاصطناعي يعملان فوراً!', false);
           return;
